@@ -32,7 +32,8 @@ void hardware_init() {
 }
 
 static void setupGPIO() {
-  GPIOB_ModeCfg(KEY_A_Pin | KEY_B_Pin, GPIO_ModeIN_PU);
+  GPIOA_ModeCfg(KEY_A_Pin, GPIO_ModeIN_PU); // Левая кнопка на PA14 (8-я ножка)
+  GPIOB_ModeCfg(KEY_B_Pin, GPIO_ModeIN_PU); // Правая кнопка на PB10 (9-я ножка)
   GPIOA_ModeCfg(MOVEMENT_Pin, GPIO_ModeIN_PU);
   armMovementInterrupt();
   PFIC_EnableIRQ(GPIO_A_IRQn);
