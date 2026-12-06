@@ -13,8 +13,8 @@
 #include <stdbool.h>
 
 // Port B
-#define KEY_A_Pin      GPIO_Pin_15 // Left button, to GND
-#define KEY_B_Pin      GPIO_Pin_14 // Right button, to GND
+#define KEY_A_Pin      GPIO_Pin_14 // Left button, to GND
+#define KEY_B_Pin      GPIO_Pin_10 // Right button, to GND
 #define SCL_Pin        GPIO_Pin_12 // OLED, push-pull bit-bang like the stock firmware
 #define SDA_Pin        GPIO_Pin_13 // OLED, open drain emulated through the direction register
 #define OLED_RESET_Pin GPIO_Pin_4
