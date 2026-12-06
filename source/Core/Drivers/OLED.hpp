@@ -14,6 +14,7 @@
 #include "configuration.h"
 #include <BSP.h>
 #include <stdbool.h>
+#include <cstring>
 #include <string.h>
 
 #ifdef __cplusplus
