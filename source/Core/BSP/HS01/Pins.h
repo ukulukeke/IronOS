@@ -1,4 +1,4 @@
-/*
+//*
  * Pins.h
  *
  * FNIRSI HS-01 (WCH CH571F), pin map recovered from the stock firmware
