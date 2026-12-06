@@ -32,7 +32,7 @@ uint16_t getInputVoltageX10(uint16_t divisor, uint8_t sample) {
   return res;
 }
 
-uint8_t getButtonA() { return GPIOB_ReadPortPin(KEY_A_Pin) ? 0 : 1; }
+uint8_t getButtonA() { return GPIOA_ReadPortPin(KEY_A_Pin) ? 0 : 1; }
 uint8_t getButtonB() { return GPIOB_ReadPortPin(KEY_B_Pin) ? 0 : 1; }
 
 void BSPInit(void) {}
